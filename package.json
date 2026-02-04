@@ -1,0 +1,36 @@
+{
+  "name": "exceljs_lambda",
+  "version": "1.0.0",
+  "description": "A dynamic AWS Lambda function that generates Excel files (.xlsx) from JSON configurations. Supports multiple sheets, custom styling, hyperlinks, and various data formats with high performance and flexibility.",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=22.20.0"
+  },
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node test/local-test.js",
+    "start": "npm run build && node test/local-test.js",
+    "excel-to-json": "npx ts-node --project . test/excel-to-json-cli.ts"
+  },
+  "dependencies": {
+    "exceljs": "4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PewDieRes/EXCELJS_LAMBDA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PewDieRes/EXCELJS_LAMBDA/issues"
+  },
+  "homepage": "https://github.com/PewDieRes/EXCELJS_LAMBDA#readme"
+}
