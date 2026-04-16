@@ -29,3 +29,30 @@ Thumbs.db
 # Test / coverage
 coverage/
 .nyc_output/
+
+# --- personal-projects: standard ignores ---
+node_modules/
+dist/
+build/
+out/
+.next/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+target/
+.gradle/
+*.log
+coverage/
+.nyc_output/
+.vercel/
+*.pem
+uploads/
+*.zip
+
